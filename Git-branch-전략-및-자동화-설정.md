@@ -15,7 +15,7 @@ GitHub Flow 정책의 흐름은 다음과 같습니다.
 6. 최종 Merge
     1) 라이브 서버(혹은 테스트 환경)에 배포했음에도 문제가 발견되지 않았다면 그대로 main 브랜치에 푸시를 하고, 즉시 배포를 진행합니다.
 
-# 브랜치 자동화
+# 브랜치 생성 자동화
 [Create Issue Branch](https://github.com/marketplace/actions/create-issue-branch#license)를 이용해, 이슈가 생성될 때마다 이슈에 해당하는 브랜치가 자동으로 생성되도록 설정했습니다.<br><br>
 사용시 장점은 다음과 같습니다.
 * GitHub Flow 전략에 적합합니다.
