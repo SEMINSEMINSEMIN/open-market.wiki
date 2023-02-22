@@ -22,6 +22,6 @@
 <details>
 <summary>JS</summary>
 <ul>
-<li><a href="https://github.com/SEMINSEMINSEMIN/open-market/wiki/Failed-to-construct-'CustomElement':-The-result-must-not-have-attributes"></a></li>
+<li><a href="https://github.com/SEMINSEMINSEMIN/open-market/wiki/Failed-to-construct-'CustomElement':-The-result-must-not-have-attributes">Failed to construct 'CustomElement': The result must not have attributes</a></li>
 </ul>
 </details>
