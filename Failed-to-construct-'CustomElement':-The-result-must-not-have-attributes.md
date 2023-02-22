@@ -214,3 +214,5 @@ customElements.define("loading-indicator", Loading);
 const $modal = $("#modal");
 document.createElement("loading-indicator");
 ```
+
+https://stackoverflow.com/questions/43836886/failed-to-construct-customelement-error-when-javascript-file-is-placed-in-head
