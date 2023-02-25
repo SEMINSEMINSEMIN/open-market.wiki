@@ -28,3 +28,41 @@ background-color를 바꾸는 대신, opacity를 조정하는 접근 방법을 �
     <div class="f_circleBg" id="circleBg_01"></div>
 </div>
 ```
+그리고 css를 아래와 같이 적용합니다. 📎 더 자세히 코드 보기
+```css
+.f_circleG{
+    position: absolute;
+    background-color: rgba(240,240,240,0.85);
+    opacity: 1;
+    z-index: -1;
+    height: 22px;
+    width: 22px;
+    border-radius: 11px;
+}
+
+.f_circleBg {
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    background-color: rgb(33, 191, 72);
+    opacity: 0;
+    z-index: 1;
+    border-radius: 11px;
+    animation-name: f_fadeG;
+    animation-duration: 1.2s;
+    animation-iteration-count: infinite;
+    animation-direction: normal;
+}
+
+@keyframes f_fadeG{
+    0%{
+        opacity: 1;
+    }
+
+    100%{
+        opacity: 0;
+    }
+}
+```
