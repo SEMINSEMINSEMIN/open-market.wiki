@@ -28,7 +28,7 @@ background-color를 바꾸는 대신, opacity를 조정하는 접근 방법을 �
     <div class="f_circleBg" id="circleBg_01"></div>
 </div>
 ```
-그리고 css를 아래와 같이 적용합니다. 📎 더 자세히 코드 보기
+그리고 css를 아래와 같이 적용합니다. [📎 더 자세히 코드 보기](https://github.com/SEMINSEMINSEMIN/open-market/commit/c3bfbb1284b0ce358caecf3a8a3374ea2610e160)
 ```css
 .f_circleG{
     position: absolute;
