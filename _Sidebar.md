@@ -16,12 +16,11 @@
 <details>
 <summary>CSS</summary>
 <ul>
-<li><a href="https://github.com/SEMINSEMINSEMIN/open-market/wiki/animation-performance-when-using-background-color">animation performance when using background color</a></li>
+<li><a href="https://github.com/SEMINSEMINSEMIN/open-market/wiki/background-color%EB%A5%BC-%EC%A1%B0%EC%A0%95%ED%95%98%EB%8A%94-%EC%95%A0%EB%8B%88%EB%A9%94%EC%9D%B4%EC%85%98%EC%9D%98-%EB%A6%AC%ED%8E%98%EC%9D%B8%ED%8A%B8-%EB%AC%B8%EC%A0%9Cr">background color를 조정하는 애니메이션의 리페인트 문제</a></li>
 </ul>
 </details>
 <details>
 <summary>JS</summary>
 <ul>
-<li><a href="https://github.com/SEMINSEMINSEMIN/open-market/wiki/Failed-to-construct-'CustomElement':-The-result-must-not-have-attributes">Failed to construct 'CustomElement': The result must not have attributes</a></li>
 </ul>
 </details>
