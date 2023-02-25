@@ -22,6 +22,9 @@ background-color를 바꾸면 리페인트가 일어나기 때문에, 웹페이�
 
 background-color를 바꾸는 대신, opacity를 조정하는 접근 방법을 사용했습니다. opacity란 요소의 불투명도로, 0과 1 사이의 값을 가지며 0에 가까울 수록 투명합니다. opaicty를 변경하면 리페인트가 발생하지 않습니다.
 
-우선 
+우선 각각의 원의 HTML 구조를 다음과 같이 작성합니다. div.f_circleG 내 div.f_circleBg를 넣은 이유는 각각의 원에 레이어를 두 개 만들기 위함입니다. div.f_circleG는 background-color를 흰색으로 가지고 있는 레이어입니다. div.f_circleBg는 background-color를 초록색으로 가지고 있는 레이어이며, 이 요소에 opacity를 조정하는 애니메이션을 걸 것입니다.
 ```html
+<div class="f_circleG" id="frotateG_01">
+    <div class="f_circleBg" id="circleBg_01"></div>
+</div>
 ```
